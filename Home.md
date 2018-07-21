@@ -1,4 +1,3 @@
 Welcome to the KSort wiki!
-!> ```javascript
-!> alert("42");
-!> ```
+<details>
+<summary>F</summary>
